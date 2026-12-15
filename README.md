@@ -19,4 +19,25 @@
 
 ## Activity
 
-[![2025 GitHub calendar with 2,092 contributions](activity.svg)](https://github.com/htnghia1423?tab=overview&amp;from=2025-01-01&amp;to=2025-12-31)
+![2026 GitHub calendar with 20 contributions](activity-2026.svg)
+
+<details>
+<summary>2025 &middot; 2,092 contributions</summary>
+
+![2025 GitHub calendar with 2,092 contributions](activity.svg)
+
+</details>
+
+<details>
+<summary>2024 &middot; 667 contributions</summary>
+
+![2024 GitHub calendar with 667 contributions](activity-2024.svg)
+
+</details>
+
+<details>
+<summary>2023 &middot; 44 contributions</summary>
+
+![2023 GitHub calendar with 44 contributions](activity-2023.svg)
+
+</details>
