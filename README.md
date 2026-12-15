@@ -1,28 +1,22 @@
-![Thunder - Web apps, mobile and developer tools](./thunder.svg)
+![Thunder | @htnghia1423 | I build web and mobile apps.](hero.svg)
 
-Hi, I'm Thunder. I build web and mobile apps with TypeScript. Most of my work here is on team projects, from thesis management to online learning.
+## Featured team projects
 
-## Team projects
+<a href="https://github.com/5-logic/the-sync-frontend"><img width="400" alt="TheSync | Thesis groups &amp; invitations | 1,300 commits" src="TheSync.svg"></a> &nbsp; <a href="https://github.com/lzaycoe/brainbox-frontend"><img width="400" alt="BrainBox | Courses &amp; payment history | 386 commits" src="BrainBox.svg"></a>
 
-**[TheSync](https://github.com/5-logic/the-sync-frontend)** &nbsp; `TypeScript` &nbsp; [1,300 commits](https://github.com/5-logic/the-sync-frontend/commits?author=htnghia1423)  
-Built views for thesis and group details and refined how students invite teammates.
+<a href="https://github.com/hardingadonis/ligevan"><img width="400" alt="Ligevan | Course &amp; voucher controls | 249 commits" src="Ligevan.svg"></a> &nbsp; <a href="https://github.com/hardingadonis/saledock"><img width="400" alt="SaleDock | Order tracking &amp; validation | 54 commits" src="SaleDock.svg"></a>
 
-**[BrainBox](https://github.com/lzaycoe/brainbox-frontend)** &nbsp; `TypeScript` &nbsp; [386 commits](https://github.com/lzaycoe/brainbox-frontend/commits?author=htnghia1423)  
-Worked on course listings, payment history components and loading states.
 
-**[Ligevan](https://github.com/hardingadonis/ligevan)** &nbsp; `TypeScript` &nbsp; [249 commits](https://github.com/hardingadonis/ligevan/commits?author=htnghia1423)  
-Added controls for editing courses and vouchers, and validated course prices.
+[Gift Idea Tracker](https://github.com/fptqnk17/gift-idea-tracker) &middot; I built recipient screens and gift cards and integrated Redux.
 
-**[SaleDock](https://github.com/hardingadonis/saledock)** &nbsp; `Java` &nbsp; [54 commits](https://github.com/hardingadonis/saledock/commits?author=htnghia1423)  
-Added order status and pagination to the sales module and fixed quantity checks.
+**Personal projects** &nbsp; [Corelinks](https://github.com/htnghia1423/corelinks) &middot; Discord task bot &nbsp; / &nbsp; [Pizy QR](https://github.com/htnghia1423/Pizy_QR) &middot; Mobile app
 
-**[Gift Idea Tracker](https://github.com/fptqnk17/gift-idea-tracker)** &nbsp; `TypeScript` &nbsp; [25 commits](https://github.com/fptqnk17/gift-idea-tracker/commits?author=htnghia1423)  
-Built recipient screens and gift cards and integrated Redux across the app.
+## Tech stack
 
-## Personal projects
+<img width="400" alt="Languages | TypeScript JavaScript Python Java C#" src="stack-1.svg"> &nbsp; <img width="400" alt="Frontend | React Next.js Vue.js Tailwind Sass Vite" src="stack-2.svg">
 
-**[Corelinks](https://github.com/htnghia1423/corelinks)** &nbsp; `discord.js`  
-A Discord bot for managing project tasks.
+<img width="400" alt="Backend &amp; data | Node.js NestJS Prisma PostgreSQL MongoDB Firebase Supabase" src="stack-3.svg"> &nbsp; <img width="400" alt="Tools &amp; testing | Git Docker Actions Vercel Playwright Jest" src="stack-4.svg">
 
-**[Pizy QR](https://github.com/htnghia1423/Pizy_QR)** &nbsp; `React Native`  
-A mobile app built with Expo and Firebase.
+## Activity
+
+[![2025 GitHub calendar with 2,092 contributions](activity.svg)](https://github.com/htnghia1423?tab=overview&amp;from=2025-01-01&amp;to=2025-12-31)
